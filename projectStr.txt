@@ -1,0 +1,119 @@
+ecommerce-backend/
+│── src/
+│   │── app.module.ts
+│   │── main.ts
+│   │
+│   ├── common/                          # Shared utils & core
+│   │   ├── decorators/
+│   │   │   └── roles.decorator.ts       # Role-based access
+│   │   ├── guards/
+│   │   │   ├── jwt.guard.ts             # JWT guard
+│   │   │   └── roles.guard.ts           # Role guard (admin, user)
+│   │   ├── interceptors/
+│   │   │   └── logging.interceptor.ts
+│   │   ├── pipes/
+│   │   │   └── validation.pipe.ts
+│   │   └── dto/
+│   │       └── pagination.dto.ts
+│   │
+│   ├── config/
+│   │   ├── config.module.ts
+│   │   └── config.service.ts
+│   │
+│   ├── auth/                            # 🔐 Authentication (JWT + Passport)
+│   │   ├── auth.module.ts
+│   │   ├── auth.controller.ts
+│   │   ├── auth.service.ts
+│   │   ├── jwt.strategy.ts
+│   │   ├── local.strategy.ts
+│   │   ├── jwt.guard.ts
+│   │   ├── dto/
+│   │   │   ├── login.dto.ts
+│   │   │   └── signup.dto.ts
+│   │   └── interfaces/
+│   │       └── jwt-payload.interface.ts
+│   │
+│   ├── users/                           # 👤 Users (customers + admin)
+│   │   ├── users.module.ts
+│   │   ├── users.controller.ts
+│   │   ├── users.service.ts
+│   │   ├── users.entity.ts
+│   │   └── dto/
+│   │       └── create-user.dto.ts
+│   │
+│   ├── products/                        # 🛍️ Products
+│   │   ├── products.module.ts
+│   │   ├── products.controller.ts
+│   │   ├── products.service.ts
+│   │   ├── product.entity.ts
+│   │   └── dto/
+│   │       ├── create-product.dto.ts
+│   │       └── update-product.dto.ts
+│   │
+│   ├── categories/                      # 📂 Product Categories
+│   │   ├── categories.module.ts
+│   │   ├── categories.controller.ts
+│   │   ├── categories.service.ts
+│   │   ├── category.entity.ts
+│   │   └── dto/
+│   │       └── create-category.dto.ts
+│   │
+│   ├── cart/                            # 🛒 Cart
+│   │   ├── cart.module.ts
+│   │   ├── cart.controller.ts
+│   │   ├── cart.service.ts
+│   │   ├── cart.entity.ts
+│   │   └── dto/
+│   │       └── add-to-cart.dto.ts
+│   │
+│   ├── orders/                          # 📦 Orders
+│   │   ├── orders.module.ts
+│   │   ├── orders.controller.ts
+│   │   ├── orders.service.ts
+│   │   ├── order.entity.ts
+│   │   └── dto/
+│   │       └── create-order.dto.ts
+│   │
+│   ├── payments/                        # 💳 Payments
+│   │   ├── payments.module.ts
+│   │   ├── payments.controller.ts
+│   │   ├── payments.service.ts
+│   │   ├── payment.entity.ts
+│   │   └── dto/
+│   │       └── payment.dto.ts
+│   │
+│   ├── reviews/                         # ⭐ Reviews
+│   │   ├── reviews.module.ts
+│   │   ├── reviews.controller.ts
+│   │   ├── reviews.service.ts
+│   │   ├── review.entity.ts
+│   │   └── dto/
+│   │       └── create-review.dto.ts
+│   │
+│   ├── coupons/                         # 🎟️ Coupons & Discounts
+│   │   ├── coupons.module.ts
+│   │   ├── coupons.controller.ts
+│   │   ├── coupons.service.ts
+│   │   ├── coupon.entity.ts
+│   │   └── dto/
+│   │       └── create-coupon.dto.ts
+│   │
+│   ├── admin/                           # 👨‍💼 Admin (single vendor dashboard)
+│   │   ├── admin.module.ts
+│   │   ├── admin.controller.ts
+│   │   ├── admin.service.ts
+│   │   └── dashboard.entity.ts
+│   │
+│   ├── database/                        # 🗄️ Database Config
+│   │   ├── database.module.ts
+│   │   └── database.providers.ts
+│   │
+│   └── utils/                           # 🛠️ Helper functions
+│       └── password.util.ts
+│
+│── test/                                # Unit & E2E tests
+│── .env
+│── package.json
+│── tsconfig.json
+│── nest-cli.json
+│── README.md
